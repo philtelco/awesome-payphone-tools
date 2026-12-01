@@ -21,6 +21,16 @@ Cool software for programming of controlling payphones
 
 ## Intracom cardphones
 
+### Manager
+
+- [vekejsn/int_manager](https://github.com/vekejsn/int_manager) - an server to manage the Intracom INT line of payphones
+
+### Emulator
+
+- [vekejsn/intracom-emulator](https://github.com/vekejsn/intracom-emulator) - "close-enough" emulator for the Intracom INT line of payphones
+
+### Documentation
+
 - [vekejsn/intracom-payphones](https://github.com/vekejsn/intracom-payphones/) - mixed resource, reverse-engineering and documentation repository, regarding the Intracom cardphones (INT-100, INT-200, INT-200 GSM, ...)
 
 ## Iskra Jatena
@@ -44,6 +54,10 @@ Cool software for programming of controlling payphones
 - [jxburros/mm_manager](https://github.com/jxburros/mm_manager) - A SIP-enabled fork of mm_manager, the Millennium Manager by Howard M. Harte. Supports Nortel Millenniums, Elcotel, and Protel phones.
 - [vekejsn/mm_manager](https://github.com/vekejsn/mm_manager) - Extension of hharte's mm_manager with support for TTY, TCP ingest, and other small improvements.
 
+### Emulator
+
+- [vekejsn/millennium-emulator](https://github.com/vekejsn/millennium-emulator) - close enough" emulator for the Nortel Millennium series of payphones
+
 ### Alternative uses
 
 - [kmatzen/millennium](https://github.com/kmatzen/millennium) - The Millennium Project breathes new life into the Nortel Millennium public telephone by replacing much of its original electronics with modern hardware and software. The project integrates a Raspberry Pi Zero 2 W, two Arduinos, and a VoIP software stack while retaining all the original hardware, including the display, keypad, coin acceptor, magstripe reader, handset, and ringer speaker.
@@ -51,6 +65,7 @@ Cool software for programming of controlling payphones
 ### Tools
 
 - [Millennium Demo Firmware Customizer](https://payphones.telesfor.org/nortel-demo/)
+- [Millennium Firmware Patcher](https://beus.cc/tools/millennium/patcher/) - Add inbound NCC & change modem modes for any given firmware. Source available [here](https://github.com/vekejsn/millennium-firmware-patcher)
 
 ### Documentation & resources
 
